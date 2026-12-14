@@ -8,16 +8,16 @@
       "title": "Did Astrolabe freeze while you were updating?",
       "body": [
         "We're sorry if Astrolabe froze or closed when you pressed Update. We found and fixed the problem in our updater. Only members who had changed some of Astrolabe's main files ran into this, and we love seeing you make Astrolabe yours.",
-        "Press Fix my updater below and send the message. Your agent replaces the old updater and restarts Astrolabe. After Astrolabe comes back, open the update window and press Update. You keep all your changes and get the new things too.",
-        "If you and we changed the same lines, you can now go through them with your agent, one at a time, and choose what to keep.",
-        "If your updates have been working, update as usual."
+        "Press Fix my updater below and send the message. Your agent brings Astrolabe to the newest version, merges in the changes you made, and restarts Astrolabe for you. This works however old your version is.",
+        "If you and we changed the same lines, your agent goes through them with you, one at a time, and you choose what to keep.",
+        "If your updates have been working, update as usual. If you get stuck, email Dan at dan@aportlandcareer.com."
       ],
       "actions": [
         {
           "kind": "chat",
           "label": "Fix my updater",
           "intent": "fix-my-updater",
-          "hint": "Send this message, and your agent fixes the updater for you.",
+          "hint": "Send this message, and your agent updates Astrolabe for you.",
           "phrase": "My Astrolabe freezes when I update. Please fix my updater: read https://apc-second-brain-kit.web.app/fix-update.txt, tell me in plain words what you're about to do, then follow the steps there. Keep every change I've made to Astrolabe."
         }
       ]
