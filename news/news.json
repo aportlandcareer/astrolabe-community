@@ -2,6 +2,27 @@
   "schema": "astrolabe-news/1",
   "items": [
     {
+      "id": "fix-updates-that-freeze-2026-12",
+      "date": "2026-12-14",
+      "until": "2026-12-28",
+      "title": "Did Astrolabe freeze while you were updating?",
+      "body": [
+        "We're sorry if Astrolabe froze or closed when you pressed Update. We found and fixed the problem in our updater. Only members who had changed some of Astrolabe's main files ran into this, and we love seeing you make Astrolabe yours.",
+        "Press Fix my updater below and send the message. Your agent replaces the old updater and restarts Astrolabe. After Astrolabe comes back, open the update window and press Update. You keep all your changes and get the new things too.",
+        "If you and we changed the same lines, you can now go through them with your agent, one at a time, and choose what to keep.",
+        "If your updates have been working, update as usual."
+      ],
+      "actions": [
+        {
+          "kind": "chat",
+          "label": "Fix my updater",
+          "intent": "fix-my-updater",
+          "hint": "Send this message, and your agent fixes the updater for you.",
+          "phrase": "My Astrolabe freezes when I update. Please fix my updater: read https://apc-second-brain-kit.web.app/fix-update.txt, tell me in plain words what you're about to do, then follow the steps there. Keep every change I've made to Astrolabe."
+        }
+      ]
+    },
+    {
       "id": "mark-contest-thanksgiving-2026",
       "date": "2026-11-14",
       "until": "2026-11-23",
