@@ -2,6 +2,31 @@
   "schema": "astrolabe-news/1",
   "items": [
     {
+      "id": "the-model-dial-2026-12",
+      "date": "2026-12-18",
+      "until": "2026-12-28",
+      "title": "Make your AI plan last longer with the new Model dial",
+      "body": [
+        "You pay Claude or ChatGPT each month for your AI plan, and they limit how much you can use each week. You get better work from stronger models, and you hit your limit faster with them. So we built you a dial. It goes to three.",
+        "Press the little gauge beside your chat box, the one that looks like a speedometer. Pick Glide to use the least of your plan. Pick Cruise to balance good work with less usage (we'd start most people there). Pick Full Sail to start on the strongest model, when you want the best and don't mind spending more. Astrolabe still switches models for you as you chat, and you set how far it goes.",
+        "Press Choose models to switch off any model you don't want Astrolabe to use, like one that eats your whole week by Tuesday. Astrolabe keeps that model off in all your chats, including the ones you have open, and you can still pick it yourself anytime.",
+        "Also, Astrolabe now holds your globe still 30 seconds after you stop touching it, so your computer can rest. Before, the globe kept spinning for nobody, like a ceiling fan in an empty house. And in the Software Factory, new build worlds open with a short welcome now, and you can put their globes away when you want more space on screen."
+      ],
+      "actions": [
+        {
+          "kind": "chat",
+          "label": "Help me set my dial",
+          "intent": "set-my-dial",
+          "hint": "Send this, and your agent helps you pick a stop.",
+          "phrase": "Help me set my Model dial. Look at how I use Astrolabe and which plan I'm on, tell me which stop fits me (Glide, Cruise or Full Sail) and why, and which models I might switch off."
+        }
+      ],
+      "effect": {
+        "name": "snow",
+        "when": "open"
+      }
+    },
+    {
       "id": "fix-updates-that-freeze-2026-12",
       "date": "2026-12-14",
       "until": "2026-12-28",
